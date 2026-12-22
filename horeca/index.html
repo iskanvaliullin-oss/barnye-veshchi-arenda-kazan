@@ -3,11 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Барные вещи — HoReCa Radar Казань v3.3</title>
+<title>Барные вещи — HoReCa Radar Казань v4</title>
 <style>:root{--ink:#17212b;--mut:#718096;--line:#e4e9ed;--nav:#102a3c;--green:#176b45;--blue:#315f80;--bg:#f4f6f8}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Inter,Segoe UI,Arial,sans-serif}.layout{max-width:1540px;margin:auto;display:grid;grid-template-columns:210px 1fr;gap:26px;padding:28px 20px 70px}.side{position:sticky;top:20px;align-self:start;background:var(--nav);padding:18px 12px;border-radius:18px}.side b{color:#fff;display:block;padding:5px 10px 14px}.side a{display:block;color:#cfe0e9;text-decoration:none;padding:9px 10px;border-radius:9px}.hero{background:linear-gradient(120deg,#102536,#28556d);color:#fff;padding:32px;border-radius:24px}.hero h1{margin:5px 0;font-size:34px}.hero p{color:#dce7ed;max-width:950px}.date,.muted{color:#8a99a5;font-size:12px}.hero .date{color:#bed0dc}.metrics{display:flex;gap:30px;margin-top:22px;flex-wrap:wrap}.metric small{display:block;color:#bed0dc}.metric strong{font-size:21px}.section{margin-top:34px}.section h2{font-size:24px;margin:0 0 12px}.taskbox,.tbl,.eventlist{overflow:auto;background:#fff;border:1px solid var(--line);border-radius:15px}table{border-collapse:collapse;width:100%;min-width:1000px}th,td{padding:12px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}th{font-size:10px;text-transform:uppercase;color:var(--mut);background:#fafbfc}.taskbox table{min-width:900px}.taskbox td:first-child{font-weight:900;color:var(--green)}.task-result{font-size:12px;color:#5e6972}.filters,.typefilters,.dayfilters{display:flex;gap:7px;margin:10px 0;flex-wrap:wrap}.filter-btn,.type-btn,.day-btn,.archive-btn{border:1px solid var(--line);background:#fff;border-radius:20px;padding:7px 11px;cursor:pointer;font:inherit;font-size:12px}.filter-btn[aria-pressed=true]{background:#17384c;color:#fff;border-color:#17384c}.type-btn[aria-pressed=true]{background:#e5f1eb;color:#13583a;border-color:#b8d8c5;font-weight:800}.day-btn[aria-pressed=true]{background:#315f80;color:#fff;border-color:#315f80;font-weight:800}.archive-btn[aria-pressed=true]{background:#fff4da;color:#8a5a00;border-color:#e6c978;font-weight:800}.lead-link{color:#164a67;text-decoration:none;border-bottom:1px dashed #9fb1bd}.score{font-weight:900}.conf,.potential,.created{display:inline-flex;padding:4px 7px;border-radius:999px;font-size:10px;font-weight:900;white-space:nowrap}.conf-high,.high{background:#e8f5ed;color:#176b45}.conf-mid,.medium{background:#fff4da;color:#8a5a00}.conf-low,.low{background:#f0f2f4;color:#667085}.created{background:#edf3f7;color:#315f80}.archive-mark{display:inline-flex;margin-top:5px;padding:3px 6px;border-radius:999px;background:#f0f2f4;color:#667085;font-size:9px;font-weight:900}.holiday-grid,.season-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.holiday-card,.season-card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px}.holiday-card{min-height:158px}.holiday-date{font-size:12px;font-weight:900;color:var(--green);text-transform:uppercase}.holiday-card h3,.season-card h3{font-size:17px;line-height:1.2;margin:7px 0 9px}.holiday-card p,.season-card p{font-size:12px;color:#5d6972}.season-top{display:flex;align-items:center;justify-content:space-between;gap:8px}.season-index{font-size:12px;font-weight:900;color:#315f80}.sell{margin-top:10px;padding-top:10px;border-top:1px solid var(--line);font-size:12px}.sell b{color:var(--green)}.eventlist{overflow:hidden}.eventrow{display:grid;grid-template-columns:135px minmax(220px,1fr) 190px minmax(220px,1.2fr);gap:18px;padding:14px 18px;border-bottom:1px solid var(--line);align-items:center}.eventrow time{font-weight:900;color:var(--green)}.eventrow .why{color:#5e6972;font-size:12px}.empty{display:none;padding:18px;background:#fff;border:1px solid var(--line);border-radius:15px;color:var(--mut);text-align:center}.foot{margin-top:28px;color:var(--mut);font-size:12px}.history-note{background:#eef4f7;border-left:4px solid #315f80;padding:10px 12px;border-radius:10px;font-size:12px;margin:10px 0}.suggestbox{background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px}.suggestgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.suggestbox label{display:block;font-size:11px;font-weight:800;color:var(--mut);margin:8px 0 4px}.suggestbox input,.suggestbox textarea{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:10px;font:inherit}.suggestbox textarea{min-height:110px;resize:vertical}.suggestbox button{margin-top:12px;border:0;background:#17384c;color:#fff;border-radius:10px;padding:10px 14px;font:inherit;font-weight:800;cursor:pointer}.suggest-status{margin-top:10px;font-size:12px;color:var(--mut)}/* Лиды: компактный просмотр с раскрытием подробностей по строке. */#leadTable{table-layout:fixed;min-width:1120px}#leadTable th,#leadTable td{padding:10px 9px;line-height:1.35}#leadTable th:nth-child(1),#leadTable td:nth-child(1){width:6%}#leadTable th:nth-child(2),#leadTable td:nth-child(2){width:13%}#leadTable th:nth-child(3),#leadTable td:nth-child(3){width:8%}#leadTable th:nth-child(4),#leadTable td:nth-child(4){width:18%}#leadTable th:nth-child(5),#leadTable td:nth-child(5){width:11%}#leadTable th:nth-child(6),#leadTable td:nth-child(6){width:8%}#leadTable th:nth-child(7),#leadTable td:nth-child(7){width:10%}#leadTable th:nth-child(8),#leadTable td:nth-child(8){width:5%}#leadTable th:nth-child(9),#leadTable td:nth-child(9){width:10%}#leadTable th:nth-child(10),#leadTable td:nth-child(10){width:11%}.lead-clamp{display:-webkit-box;-webkit-box-orient:vertical;overflow:hidden;-webkit-line-clamp:2;line-clamp:2;overflow-wrap:anywhere}.lead-expanded .lead-clamp{display:block;overflow:visible}.lead-more{margin-top:5px;padding:0;border:0;background:transparent;color:#164a67;font:700 11px/1.3 Inter,Segoe UI,Arial,sans-serif;cursor:pointer;text-decoration:underline;text-underline-offset:2px}.lead-more:hover,.lead-more:focus-visible{color:#0e354b}.lead-more:focus-visible{outline:2px solid #315f80;outline-offset:2px;border-radius:2px}@media(max-width:1150px){.holiday-grid,.season-grid{grid-template-columns:repeat(2,1fr)}}@media(max-width:900px){.layout{grid-template-columns:1fr;padding:12px}.side{position:sticky;top:0;z-index:4;display:flex;overflow:auto;border-radius:0 0 12px 12px}.side b{display:none}.side a{white-space:nowrap}.eventrow{grid-template-columns:1fr}.hero h1{font-size:28px}#leadTable{min-width:1000px}#leadTable th,#leadTable td{padding:9px 8px}}@media(max-width:600px){.holiday-grid,.season-grid{grid-template-columns:1fr}}</style>
 <!-- Roistat Counter Start -->
 <script>(function(w, d, s, h, id) {w.roistatProjectId = id; w.roistatHost = h; w.roistatPage = d.location.href; w.roistatReferrer = d.referrer;var p = d.location.protocol == "https:" ? "https://" : "http://";var u = /^.*roistat_visit=[^;]+(.*)?$/.test(d.cookie) ? "/dist/module.js" : "/api/site/1.0/"+id+"/init?referrer="+encodeURIComponent(d.location.href);var js = d.createElement(s); js.charset="UTF-8"; js.async = 1; js.src = p+h+u; var js2 = d.getElementsByTagName(s)[0]; js2.parentNode.insertBefore(js, js2);})(window, document, 'script', 'cloud.roistat.com', 'c54b95087834eb7d67b72a278877ead8');</script>
 <!-- Roistat Counter End -->
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
+<link rel="stylesheet" href="./radar-ui.css">
 </head>
 <body>
 <div class="layout">
@@ -16,6 +18,7 @@
 <a href="#top">Обзор</a>
 <a href="#actions">Действия</a>
 <a href="#openings">Лиды</a>
+<a href="#lead-map">Карта</a>
 <a href="#holidays">Профпраздники</a>
 <a href="#season">Сезонность</a>
 <a href="#events">События</a>
@@ -23,14 +26,14 @@
 </nav>
 <main id="top">
 <header class="hero">
-<small>БАРНЫЕ ВЕЩИ · HORECA SALES RADAR v3.3</small>
-<h1>Казань: где появится спрос на посуду и хозтовары</h1>
-<p>Радар превращает сигнал в задачу продаж, хранит историю лидов и показывает свежие HoReCa-объекты по дневным снимкам.</p>
+<small>БАРНЫЕ ВЕЩИ · HORECA SALES RADAR v4</small>
+<h1>HoReCa-радар Казани</h1>
+<p>Потенциальные клиенты, задачи продаж и коммерческие события.</p>
 <div class="date">Обновлено 15.09.2026</div>
 <div class="metrics">
 <div class="metric">
 <small>Целевые форматы</small>
-<strong>4</strong>
+<strong>6</strong>
 </div>
 <div class="metric">
 <small>Активных лидов</small>
@@ -47,7 +50,7 @@
 </div>
 </header>
 <section class="section" id="actions">
-<h2>Что делать сейчас · декомпозиция</h2>
+<h2>Что делать сейчас</h2>
 <p class="muted">Каждая задача должна закончиться измеримым результатом — ЛПР, потребность, дата закупки, КП или следующий контакт.</p>
 <div class="taskbox">
 <table>
@@ -333,6 +336,7 @@
 <section class="section" id="openings">
 <h2>Лиды</h2>
 <p class="muted">Дата создания = день, когда объект впервые внесён в радар. Выбор даты показывает состав списка на конец соответствующего рабочего дня.</p>
+<div class="lead-toolbar"><label>Снимок <select id="daySelect" aria-label="Дата списка"></select></label><label>Поиск <input id="leadSearch" type="search" placeholder="Название, адрес, задача"></label><strong id="visibleCount" aria-live="polite"></strong></div>
 <div class="dayfilters" aria-label="Снимок списка лидов">
 <button class="day-btn" data-day="2026-09-15" aria-pressed="true">Сегодня · 15.09</button>
 <button class="day-btn" data-day="2026-09-14" aria-pressed="false">14.09</button>
@@ -348,7 +352,9 @@
 <button class="type-btn" data-type="hotel" aria-pressed="true">🏨 Отели</button>
 <button class="type-btn" data-type="restaurant" aria-pressed="true">🍽 Рестораны</button>
 <button class="type-btn" data-type="cafe" aria-pressed="true">☕ Кафе / кофейни</button>
-<button class="type-btn" data-type="catering" aria-pressed="true">🥂 Кейтеринг</button>
+<button class="type-btn" data-type="catering" aria-pressed="true">Кейтеринг</button>
+<button class="type-btn" data-type="clinic" aria-pressed="true">Частные клиники</button>
+<button class="type-btn" data-type="memorial" aria-pressed="true">Ритуальные службы / банкетные залы</button>
 </div>
 <div class="filters">
 <button class="filter-btn" data-rating="A+" aria-pressed="true">A+ срочно</button>
@@ -841,6 +847,11 @@
 </div>
 <div class="empty" id="emptyLeads">По выбранным фильтрам лидов нет.</div>
 </section>
+<section class="section" id="lead-map">
+<h2>Карта лидов</h2>
+<p class="muted">Казань и окрестности · фильтры и дата совпадают с разделом «Лиды». На карте отмечены адреса с подтверждёнными координатами; остальные доступны списком.</p>
+<div class="map-layout"><div id="radarMap" aria-label="Карта Казани с лидами"></div><aside><div class="map-head"><strong id="mapCount">Загрузка карты…</strong><button id="mapFit" type="button">Все точки</button></div><div id="mapList"></div></aside></div>
+</section>
 <section class="section" id="holidays">
 <h2>Календарь профпраздников</h2>
 <div class="holiday-grid">
@@ -1177,7 +1188,8 @@
 <h2>Предложить событие в радар</h2>
 <p class="muted">Новое мероприятие, открытие или другой подтверждаемый HoReCa-сигнал. Заявка не меняет сайт автоматически: сначала она попадает на проверку.</p>
 <div class="suggestbox">
-<form id="suggestForm">
+<form id="suggestForm" name="radar-suggestion" method="POST" data-netlify="true" netlify-honeypot="website">
+<input type="hidden" name="form-name" value="radar-suggestion">
 <div class="suggestgrid">
 <div>
 <label for="suggestTitle">Что добавить или проверить?</label>
@@ -1197,7 +1209,7 @@
 </form>
 </div>
 </section>
-<footer class="foot">HoReCa Radar v3.3 · обновлено 15.09.2026. Дневные снимки и архив лидов сохранены; структура разделов не менялась.</footer>
+<footer class="foot">HoReCa Radar v4 · обновлено 15.09.2026. Дневные снимки и архив лидов сохранены; структура разделов не менялась.</footer>
 </main>
 </div>
 <!-- Dynamic radar data: daily automation updates radar-data.js only -->
@@ -1205,6 +1217,8 @@
 </script>
 <script src="./radar-renderer.js">
 </script>
-<script>(()=>{const rb=[...document.querySelectorAll('.filter-btn')],tb=[...document.querySelectorAll('.type-btn')],db=[...document.querySelectorAll('.day-btn')],rows=[...document.querySelectorAll('#leadTable tbody tr')],empty=document.getElementById('emptyLeads'),archive=document.getElementById('archiveBtn');const initialDayBtn=db.find(b=>b.getAttribute('aria-pressed')==='true')||db[0];let selectedDay=initialDayBtn?initialDayBtn.dataset.day:'2026-09-15';function apply(){const ratings=new Set(rb.filter(b=>b.getAttribute('aria-pressed')==='true').map(b=>b.dataset.rating)),types=new Set(tb.filter(b=>b.getAttribute('aria-pressed')==='true').map(b=>b.dataset.type)),showArchive=archive.getAttribute('aria-pressed')==='true';let shown=0;rows.forEach(r=>{const snaps=(r.dataset.snapshots||'').split(/\s+/),rowTypes=(r.dataset.types||'').split(/\s+/),dayOk=snaps.includes(selectedDay)||(showArchive&&r.dataset.archive==='true'),ratingOk=ratings.has(r.dataset.rating),typeOk=rowTypes.some(t=>types.has(t)),visible=dayOk&&ratingOk&&typeOk;r.style.display=visible?'':'none';if(visible)shown++});empty.style.display=shown?'none':'block'}db.forEach(b=>b.addEventListener('click',()=>{db.forEach(x=>x.setAttribute('aria-pressed','false'));b.setAttribute('aria-pressed','true');selectedDay=b.dataset.day;apply()}));[...rb,...tb].forEach(b=>b.addEventListener('click',()=>{b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')==='true'?'false':'true');apply()}));archive.addEventListener('click',()=>{archive.setAttribute('aria-pressed',archive.getAttribute('aria-pressed')==='true'?'false':'true');archive.textContent=archive.getAttribute('aria-pressed')==='true'?'− Скрыть прежние лиды':'+ Прежние лиды';apply()});apply();const sf=document.getElementById('suggestForm'),ss=document.getElementById('suggestStatus');if(sf){sf.addEventListener('submit',async(e)=>{e.preventDefault();ss.textContent='Отправляю…';const fd=new FormData(sf),payload=Object.fromEntries(fd.entries());try{const r=await fetch('/api/radar-feedback',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)});const j=await r.json();if(!r.ok)throw new Error(j.error||'Ошибка отправки');ss.textContent='Принято. Заявка попадёт на проверку при следующем обновлении радара.';sf.reset()}catch(err){ss.textContent='Не удалось отправить: '+err.message}})}})();</script>
+<script>(()=>{const rb=[...document.querySelectorAll('.filter-btn')],tb=[...document.querySelectorAll('.type-btn')],db=[...document.querySelectorAll('.day-btn')],rows=[...document.querySelectorAll('#leadTable tbody tr')],empty=document.getElementById('emptyLeads'),archive=document.getElementById('archiveBtn');const initialDayBtn=db.find(b=>b.getAttribute('aria-pressed')==='true')||db[0];let selectedDay=initialDayBtn?initialDayBtn.dataset.day:'2026-09-15';function apply(){const ratings=new Set(rb.filter(b=>b.getAttribute('aria-pressed')==='true').map(b=>b.dataset.rating)),types=new Set(tb.filter(b=>b.getAttribute('aria-pressed')==='true').map(b=>b.dataset.type)),showArchive=archive.getAttribute('aria-pressed')==='true';let shown=0;rows.forEach(r=>{const snaps=(r.dataset.snapshots||'').split(/\s+/),rowTypes=(r.dataset.types||'').split(/\s+/),dayOk=snaps.includes(selectedDay)||(showArchive&&r.dataset.archive==='true'),ratingOk=ratings.has(r.dataset.rating),typeOk=rowTypes.some(t=>types.has(t)),query=(document.getElementById('leadSearch')?.value||'').trim().toLowerCase(),visible=dayOk&&ratingOk&&typeOk&&(!query||r.textContent.toLowerCase().includes(query));r.style.display=visible?'':'none';if(visible)shown++});empty.style.display=shown?'none':'block';document.getElementById('visibleCount').textContent=shown+' лидов';document.dispatchEvent(new Event('radar:filter'))}db.forEach(b=>b.addEventListener('click',()=>{db.forEach(x=>x.setAttribute('aria-pressed','false'));b.setAttribute('aria-pressed','true');selectedDay=b.dataset.day;apply()}));[...rb,...tb].forEach(b=>b.addEventListener('click',()=>{b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')==='true'?'false':'true');apply()}));archive.addEventListener('click',()=>{archive.setAttribute('aria-pressed',archive.getAttribute('aria-pressed')==='true'?'false':'true');archive.textContent=archive.getAttribute('aria-pressed')==='true'?'− Скрыть прежние лиды':'+ Прежние лиды';apply()});document.getElementById('leadSearch').addEventListener('input',apply);const select=document.getElementById('daySelect');db.forEach(b=>{const o=document.createElement('option');o.value=b.dataset.day;o.textContent=b.textContent;select.append(o)});select.value=selectedDay;select.addEventListener('change',()=>db.find(b=>b.dataset.day===select.value)?.click());apply();const sf=document.getElementById('suggestForm'),ss=document.getElementById('suggestStatus');if(sf){sf.addEventListener('submit',async(e)=>{e.preventDefault();ss.textContent='Отправляю…';const fd=new FormData(sf),payload=Object.fromEntries(fd.entries());try{const isNetlify=location.hostname.endsWith('.netlify.app');const r=await fetch(isNetlify?'/horeca/':'/api/radar-feedback',{method:'POST',headers:{'Content-Type':isNetlify?'application/x-www-form-urlencoded':'application/json'},body:isNetlify?new URLSearchParams(payload).toString():JSON.stringify(payload)});if(!r.ok)throw new Error('Сервис не принял заявку (HTTP '+r.status+')');if(!isNetlify){const j=await r.json();if(!j.ok)throw new Error(j.error||'Ошибка отправки')}ss.textContent='Принято. Заявка попадёт на проверку при следующем обновлении радара.';sf.reset()}catch(err){ss.textContent='Не удалось отправить: '+err.message}})}})();</script>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+<script src="./radar-ui.js"></script>
 </body>
 </html>

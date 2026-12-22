@@ -51,7 +51,7 @@
     tr.dataset.rating = x.rating || 'B';
     tr.dataset.types = x.types || '';
     tr.dataset.created = x.created || day || '';
-    tr.dataset.snapshots = x.snapshots || day || '';
+    tr.dataset.snapshots = [...new Set([...(x.snapshots || '').split(/\s+/).filter(Boolean), ...(!x.archive && day ? [day] : [])])].join(' ');
     if (x.archive) tr.dataset.archive = 'true';
     tr.innerHTML = `<td><span class="created">${esc(x.createdLabel || '')}</span></td>` +
       `<td>${x.url ? `<a class="lead-link" href="${esc(x.url)}" target="_blank">${esc(x.name)} ↗</a>` : esc(x.name)}</td>` +
@@ -103,12 +103,18 @@
     });
   }
 
-  (d.actions || []).forEach(x => {
+  [...(d.actions || [])].reverse().forEach(x => {
     if (!actionBody || !x.id || actionBody.querySelector(`[data-radar-id="${cssEscape(x.id)}"]`)) return;
     const tr = document.createElement('tr');
     tr.dataset.radarId = x.id;
-    tr.innerHTML = `<td>${esc(x.priority)}</td><td><b>${esc(x.name)}</b><br><span class="task-result">${esc(x.note)}</span></td>` +
-      `<td>${esc(x.step1)}</td><td>${esc(x.step2)}</td><td><b>${esc(x.result)}</b></td><td><b>${esc(x.when)}</b></td>`;
+    const task = String(x.task || '').trim();
+    const deadline = task.match(/(?:^|\s)(?:До|до)\s+(\d{1,2}\.\d{2}(?:\.\d{4})?)/)?.[1];
+    const step1 = x.step1 || 'Проверить актуальность повода, сверить контрагента в 1С и найти ЛПР.';
+    const step2 = x.step2 || task || 'Уточнить потребность и согласовать следующий контакт.';
+    const result = x.result || 'Контакт ЛПР + подтверждённая потребность или причина отказа + следующий шаг.';
+    const when = x.when || (deadline ? 'До ' + deadline + ' · проверить актуальность' : x.date ? 'Задача от ' + x.date + ' · проверить актуальность' : 'При ближайшем контакте');
+    tr.innerHTML = `<td>${esc(x.priority || 'Уточнить')}</td><td><b>${esc(x.name)}</b><br><span class="task-result">${esc(x.note || (x.date ? 'Добавлено ' + x.date : ''))}</span></td>` +
+      `<td>${esc(step1)}</td><td>${esc(step2)}</td><td><b>${esc(result)}</b></td><td><b>${esc(when)}</b></td>`;
     actionBody.prepend(tr);
   });
 
@@ -159,7 +165,7 @@
     const date = document.querySelector('.hero .date');
     if (date) date.textContent = 'Обновлено ' + displayDate;
     const foot = document.querySelector('.foot');
-    if (foot) foot.textContent = `HoReCa Radar v3.3 · обновлено ${displayDate}. Дневные снимки и архив лидов сохранены; структура разделов не менялась.`;
+    if (foot) foot.textContent = `HoReCa Radar v4 · обновлено ${displayDate}. История и архив лидов сохранены.`;
   }
 
   const metricBlocks = [...document.querySelectorAll('.metric')];
